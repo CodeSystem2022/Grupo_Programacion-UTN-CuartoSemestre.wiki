@@ -1,4 +1,4 @@
-
+![](https://isme2n.github.io/assets/img/node-logo.png)
 # ¿Qué es Node.js?
 
 Node.js es un entorno de ejecución para JavaScript construido con el motor V8 de JavaScript de Chrome. Nos permite ejecutar código JavaScript fuera del navegador, en el terminal o en el servidor. Node.js usa un modelo de concurrencia basado en eventos y operaciones de entrada y salida no bloqueantes, lo que lo hace muy eficiente y escalable.
