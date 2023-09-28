@@ -1,4 +1,4 @@
-# Definición:
+# Qué es SOLID?
 Es una regla memotécnica para cinco principios de diseño ideados para hacer que los diseños de software sean más comprensibles, flexibles y
 fáciles de mantener.
 
